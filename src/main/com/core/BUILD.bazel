@@ -1,0 +1,14 @@
+load("@rules_java//java:defs.bzl", "java_binary", "java_library")
+
+package(default_visibility = ["//visibility:public"])
+
+java_library(
+    name = "main_lib",
+    srcs = glob(["**/*.java"]),
+)
+
+java_binary(
+    name = "Main",
+    main_class = "com.core.Main",
+    runtime_deps = [":main_lib"],
+)
