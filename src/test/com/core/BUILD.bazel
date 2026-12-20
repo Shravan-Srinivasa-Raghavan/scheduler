@@ -1,8 +1,8 @@
 load("@rules_java//java:defs.bzl", "java_test")
 
 java_test(
-    name = "tests",
-    srcs = glob(["**/*.java"]),
+    name = "MainTest",
+    srcs = ["MainTest.java"],
     test_class = "com.core.MainTest",
     deps = [
         "//src/main/com/core:main_lib",
