@@ -1,0 +1,11 @@
+load("@rules_java//java:defs.bzl", "java_test")
+
+java_test(
+    name = "tests",
+    srcs = glob(["**/*.java"]),
+    test_class = "com.core.MainTest",
+    deps = [
+        "//src/main/com/core:main_lib",
+        "@maven//:junit_junit",
+    ],
+)
