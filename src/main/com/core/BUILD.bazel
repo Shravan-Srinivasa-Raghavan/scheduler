@@ -5,6 +5,9 @@ package(default_visibility = ["//visibility:public"])
 java_library(
     name = "main_lib",
     srcs = glob(["**/*.java"]),
+    deps = [
+        "//src/main/com/task:task_lib",
+    ]
 )
 
 java_binary(
